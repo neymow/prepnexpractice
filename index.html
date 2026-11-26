@@ -541,6 +541,25 @@ select.au-i{appearance:auto;background:#fff}
        <span class="card-arrow">→</span>
      </div>
    </a>
+      <a class="quiz-card" href="pentest.html"
+      style="--card-color:#b3261e;--card-icon-bg:#fbe4e1">
+     <div class="card-header">
+       <div class="card-icon"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 20 6v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></div>
+       <div>
+         <div class="card-title">CompTIA PenTest+</div>
+         <div class="card-subtitle" data-i18n="card_pentest_sub">Ethical hacking cert (PT0-003)</div>
+       </div>
+     </div>
+     <p class="card-desc"><span data-i18n="card_pentest_desc">All 5 PT0-003 domains with step-by-step lessons, scenario questions, performance-based questions and timed practice exams scored 100–900.</span></p>
+     <div class="card-meta">
+       <span class="card-tag">5 Domains</span><span class="card-tag">25 Questions</span><span class="card-tag">3 PBQs</span>
+     </div>
+     <div class="card-prog" data-exam="pentest" data-total="5"><i><u></u></i><span><b class="pn">0/5</b> <em data-i18n="lessons_word">lessons</em></span></div>
+     <div class="card-cta">
+       <button class="card-btn" data-i18n="btn_start">Start Practice</button>
+       <span class="card-arrow">→</span>
+     </div>
+   </a>
       <a class="quiz-card" href="network.html"
       style="--card-color:#1283a8;--card-icon-bg:#dff2f8">
      <div class="card-header">
@@ -1258,7 +1277,7 @@ window.HomeProgress=function(){
 (function(){
 const SUPABASE_URL='https://slygzqljbyszrxqolcks.supabase.co', SUPABASE_PUBLIC_KEY='sb_publishable_qS-vSIuh8VwJSJGWPHJlxQ_fS9bN8wQ';
 const TERMS_URL='terms.html', PRIVACY_URL='privacy.html';
-const EXAMS=[['asvab','ASVAB'],['citizenship','Citizenship'],['dmv','DMV Permit'],['cdl','CDL Permit'],['realestate','Real Estate'],['hha','HHA'],['cna','CNA'],['nremt','NREMT'],['mace','MACE'],['ged','GED'],['nclex','NCLEX'],['security','Security+'],['network','Network+'],['ccna','CCNA']];
+const EXAMS=[['asvab','ASVAB'],['citizenship','Citizenship'],['dmv','DMV Permit'],['cdl','CDL Permit'],['realestate','Real Estate'],['hha','HHA'],['cna','CNA'],['nremt','NREMT'],['mace','MACE'],['ged','GED'],['nclex','NCLEX'],['security','Security+'],['pentest','PenTest+'],['network','Network+'],['ccna','CCNA']];
 const LANGS=[['en','English'],['es','Español'],['zh','中文'],['tl','Tagalog'],['vi','Tiếng Việt'],['ar','العربية'],['fr','Français'],['ko','한국어'],['ru','Русский'],['pt','Português'],['hi','हिन्दी'],['ht','Kreyòl ayisyen'],['de','Deutsch'],['pl','Polski'],['ur','اردو'],['it','Italiano']];
 const GOALS=[[10,'Casual · 10 XP a day'],[20,'Regular · 20 XP a day'],[30,'Serious · 30 XP a day'],[50,'Intense · 50 XP a day']];
 const $=id=>document.getElementById(id);
